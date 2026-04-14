@@ -1,6 +1,6 @@
 ## Диаграмма деятельности (Аутентификация)
 
-<img width="500" height="400" alt="Activity Diagram - Authentication" src="https://github.com/user-attachments/assets/c4477711-35b8-49e9-bab4-820f1a88969e" />
+<img width="920" height="460" alt="Activity Diagram - Authentication" src="https://github.com/user-attachments/assets/c4477711-35b8-49e9-bab4-820f1a88969e" />
 
 ### Описание
 Моделирует поток управления при входе пользователя в систему. Включает две дорожки: «Пользователь» и «Система». При неверном вводе логина/пароля выводится сообщение об ошибке, и вариант использования завершается неуспешно.
@@ -9,7 +9,7 @@
 
 ## Диаграмма деятельности (CRUD Абитуриент)
 
-<img width="500" height="450" alt="Activity Diagram - CRUD Applicant" src="https://github.com/user-attachments/assets/84dd764a-91a8-40a3-a5ad-2a5fe9dfb02a" />
+<img width="920" height="460" alt="Activity Diagram - CRUD Applicant" src="https://github.com/user-attachments/assets/84dd764a-91a8-40a3-a5ad-2a5fe9dfb02a" />
 
 ### Описание
 Отображает основной сценарий работы с сущностью «Абитуриент». После выбора действия (Добавить/Редактировать/Удалить) система выполняет соответствующий подпроцесс. В случае ошибки валидации при сохранении происходит возврат к форме редактирования.
