@@ -8,3 +8,7 @@
 - **Business Logic Layer** — контроллеры (`AuthController`, `ApplicantController`, `VuzController`, `ReportController`).
 - **Data Access Layer** — репозитории (`ApplicantRepository`, `VuzRepository`, `UserRepository`) и менеджер подключения `DatabaseConnection`.
 - **База данных** — файл `applicants.db` (SQLite).
+
+---
+
+[[← Назад|Стельченко Прохор — Индивидуальное задание 1]]
