@@ -1,6 +1,6 @@
 ## Диаграмма последовательности (Аутентификация)
 
-<img width="500" height="400" alt="Sequence Diagram - Authentication" src="https://github.com/user-attachments/assets/c17a9dfb-d0a9-45ce-b6cc-5869fef422fd" />
+<img width="920" height="460" alt="Sequence Diagram - Authentication" src="https://github.com/user-attachments/assets/c17a9dfb-d0a9-45ce-b6cc-5869fef422fd" />
 
 ### Описание
 Показывает взаимодействие объектов во времени при успешном входе в систему:
@@ -13,7 +13,7 @@
 
 ## Диаграмма последовательности (Добавление абитуриента)
 
-<img width="500" height="420" alt="Sequence Diagram - Create Applicant" src="https://github.com/user-attachments/assets/0361e12a-133b-4aa1-a72a-5f2e4b5f138b" />
+<img width="920" height="460" alt="Sequence Diagram - Create Applicant" src="https://github.com/user-attachments/assets/0361e12a-133b-4aa1-a72a-5f2e4b5f138b" />
 
 ### Описание
 Описывает сценарий добавления новой записи:
