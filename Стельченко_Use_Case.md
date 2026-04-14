@@ -1,6 +1,6 @@
 ## Диаграмма вариантов использования
 
-<img width="463" height="436" alt="Use Case Diagram - Applicant Management System" src="https://github.com/user-attachments/assets/7415092c-a89f-45d9-bc0b-c6096119f8db" />
+<img width="463" height="436" alt="Use Case Diagram - Applicant Management System" src="https://github.com/user-attachments/assets/3d7382e0-57ce-4544-ad6e-53df816cb734" />
 
 ### Описание
 Описывает функциональные возможности системы «Приёмная комиссия». Основные действующие лица: **Оператор** (выполняет CRUD-операции над абитуриентами и вузами, просматривает отчёты) и **Администратор** (наследует все права Оператора и дополнительно управляет учётными записями пользователей).
