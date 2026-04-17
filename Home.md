@@ -8,3 +8,4 @@
 7. [[Презентация проекта]]
 8. [Второй репозиторий](https://github.com/CheVitel/tpmp-lab4-repo2)
 9. [Черепковский Виталий, курс по GitHub Pages](https://github.com/CheVitel/pages_course?tab=readme-ov-file)
+10. [Стельченко Прохор, курс по GitHub Pages](https://github.com/Cfera/skills-github-pages)
